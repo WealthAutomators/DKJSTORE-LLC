@@ -1,11 +1,12 @@
 import { NavLink } from "@/types";
 
 export const navigationLinks: NavLink[] = [
-  { label: "Home", href: "/" },
   { label: "Collections", href: "/categories" },
-  { label: "Shop", href: "/shop" },
-  { label: "New Arrivals", href: "/new-arrivals" },
-  { label: "Best Sellers", href: "/best-sellers" },
+  { label: "Home", href: "/" },
+  { label: "Living", href: "/categories/home" },
+  { label: "Kitchen", href: "/categories/kitchen" },
+  { label: "Electronics", href: "/categories/electronics" },
+  { label: "Beauty", href: "/categories/beauty" },
   { label: "Deals", href: "/shop?sale=true" },
   { label: "Contact", href: "/contact" },
 ];
@@ -14,7 +15,7 @@ export const navigationLinks: NavLink[] = [
 export const leftNavLinks: NavLink[] = navigationLinks.slice(0, 4);
 export const rightNavLinks: NavLink[] = navigationLinks.slice(4);
 
-export const announcementText = "Free Shipping On Orders Over $50";
+export const announcementText = "Fresh Picks Every Week";
 
 export const utilityBarLinks: { label: string; href: string }[] = [];
 
@@ -22,10 +23,11 @@ export const footerLinks = {
   shop: [
     { label: "Shop All", href: "/shop" },
     { label: "Collections", href: "/categories" },
-    { label: "New Arrivals", href: "/new-arrivals" },
-    { label: "Best Sellers", href: "/best-sellers" },
-    { label: "Deals", href: "/shop?sale=true" },
+    { label: "Living", href: "/categories/home" },
+    { label: "Kitchen", href: "/categories/kitchen" },
     { label: "Electronics", href: "/categories/electronics" },
+    { label: "Beauty", href: "/categories/beauty" },
+    { label: "Deals", href: "/shop?sale=true" },
   ],
   customerCare: [
     { label: "FAQs", href: "/faq" },

@@ -8,17 +8,17 @@ export const heroSlides: HeroSlide[] = [
   {
     id: "1",
     image: "/hero/hero-1.jpg",
-    headline: "Modern Shopping.\nCurated For You.",
+    headline: "Designed For\nEveryday Comfort.",
     description:
-      "Everything from home essentials and electronics to beauty, fashion and family favorites in one trusted destination.",
-    ctaText: "Explore Store",
-    ctaLink: "/shop",
-    secondaryCtaText: "View Deals",
-    secondaryCtaLink: "/shop?sale=true",
+      "Discover thoughtfully selected products for your home, work and everyday lifestyle.",
+    ctaText: "Explore Collection",
+    ctaLink: "/categories",
+    secondaryCtaText: "View Best Sellers",
+    secondaryCtaLink: "/best-sellers",
   },
 ];
 
-export const heroBadge = "New Season Collection";
+export const heroBadge = "New Arrivals";
 
 export const features: Feature[] = [
   {
@@ -50,32 +50,39 @@ export const features: Feature[] = [
 export const featuredCollections = [
   {
     id: "1",
-    title: "Home Essentials",
-    subtitle: "Refined pieces for bright, lived-in spaces",
-    href: "/categories/home-kitchen",
-    image: "/categories/home-kitchen.jpg",
+    title: "Living Spaces",
+    subtitle: "Soft textures and calm forms for the rooms you live in",
+    href: "/categories/home",
+    image: "/categories/home.jpg",
   },
   {
     id: "2",
-    title: "Smart Living",
-    subtitle: "Connected tech that feels effortless",
-    href: "/categories/electronics",
-    image: "/categories/electronics.jpg",
+    title: "Home Office",
+    subtitle: "Quiet tools and light for focused, comfortable work",
+    href: "/categories/office-supplies",
+    image: "/categories/office-supplies.jpg",
   },
   {
     id: "3",
-    title: "Everyday Favorites",
-    subtitle: "Beauty, fashion, and lifestyle staples",
-    href: "/categories/beauty",
-    image: "/categories/beauty.jpg",
+    title: "Modern Kitchen",
+    subtitle: "Everyday cooking made simpler and more beautiful",
+    href: "/categories/kitchen",
+    image: "/categories/kitchen.jpg",
+  },
+  {
+    id: "4",
+    title: "Everyday Essentials",
+    subtitle: "The small pieces that elevate daily rituals",
+    href: "/shop",
+    image: "/banners/featured.jpg",
   },
 ];
 
 export const editorialBanner = {
-  title: "A brighter way to shop.",
+  title: "Curated For Modern Living.",
   description:
-    "Clean design. Curated finds. Explore collections shaped around how you actually live — not the latest trend cycle.",
-  ctaText: "View Collections",
+    "We believe good design should feel effortless. DKJSTORE brings together warm materials, clean lines, and practical comfort — so your home feels collected, not cluttered.",
+  ctaText: "Browse Collection",
   ctaLink: "/categories",
   image: "/banners/featured.jpg",
 };
@@ -83,61 +90,61 @@ export const editorialBanner = {
 export const dealsEndTime = new Date(Date.now() + 1000 * 60 * 60 * 18).toISOString();
 
 export const homepageDealsSlugs = [
-  "wireless-earbuds",
+  "linen-duvet-cover-set",
   "electric-kettle",
+  "wool-throw-blanket",
   "air-fryer",
-  "dog-bed",
   "bath-towel-set",
-  "sunglasses-classic",
+  "scented-soy-candle",
 ] as const;
 
 export const homepageTrendingSlugs = [
+  "oak-serving-tray",
+  "stoneware-mug-set",
   "wireless-earbuds",
-  "bluetooth-speaker",
-  "air-fryer",
-  "kids-learning-tablet",
+  "bamboo-bathroom-set",
   "yoga-mat",
-  "gaming-headset",
-  "vitamin-c-serum-set",
+  "ceramic-dinnerware-set",
+  "essential-oil-diffuser",
   "standing-desk-lamp",
 ] as const;
 
 export const homepageBestsellerSlugs = [
-  "wireless-earbuds",
-  "bluetooth-speaker",
-  "bath-towel-set",
-  "yoga-mat",
-  "kids-learning-tablet",
-  "coffee-grinder",
-  "dog-bed",
+  "linen-duvet-cover-set",
+  "ceramic-dinnerware-set",
   "electric-kettle",
+  "wool-throw-blanket",
+  "bath-towel-set",
+  "vitamin-c-serum-set",
+  "oak-serving-tray",
+  "bluetooth-speaker",
 ] as const;
 
 export const homepageFeaturedSlugs = [
-  "wireless-earbuds",
-  "electric-kettle",
-  "bath-towel-set",
-  "kids-learning-tablet",
+  "linen-duvet-cover-set",
+  "oak-serving-tray",
+  "ceramic-dinnerware-set",
+  "wool-throw-blanket",
+  "scented-soy-candle",
+  "stoneware-mug-set",
   "standing-desk-lamp",
-  "air-fryer",
-  "yoga-mat",
-  "dog-bed",
-  "coffee-grinder",
-  "bluetooth-speaker",
+  "electric-kettle",
+  "rattan-storage-basket",
+  "olive-wood-cutting-board",
 ] as const;
 
 export const homepageNewArrivalSlugs = [
-  "stem-robot-kit",
-  "vitamin-c-serum-set",
-  "baby-monitor",
-  "foam-roller",
-  "rgb-gaming-keyboard",
-  "controller-charging-dock",
+  "linen-duvet-cover-set",
+  "wool-throw-blanket",
+  "scented-soy-candle",
+  "bamboo-bathroom-set",
+  "linen-apron",
+  "cashmere-blend-scarf",
 ] as const;
 
 export const promotionalBanner: PromoBanner = {
   id: "1",
-  title: "Everything You Need.\nOne Beautiful Shopping Experience.",
+  title: "Simple Living.\nBetter Choices.",
   description: "",
   buttonText: "Start Shopping",
   buttonLink: "/shop",
@@ -147,23 +154,23 @@ export const promotionalBanner: PromoBanner = {
 export const featuredCollection = {
   title: "Featured Products",
   description:
-    "Hand-selected pieces across electronics, home, beauty, and more — curated for modern living.",
+    "Hand-selected pieces for modern living — calm design, warm materials, lasting comfort.",
   bannerImage: "/banners/featured.jpg",
-  categorySlug: "electronics",
+  categorySlug: "home",
 };
 
 export const bestSellerTabs = [
   { label: "All", slug: "all" },
-  { label: "Electronics", slug: "electronics" },
-  { label: "Home & Kitchen", slug: "home-kitchen" },
+  { label: "Home", slug: "home" },
+  { label: "Kitchen", slug: "kitchen" },
   { label: "Beauty", slug: "beauty" },
-  { label: "Sports", slug: "sports-outdoors" },
+  { label: "Electronics", slug: "electronics" },
 ];
 
 export const newsletter = {
-  title: "Never Miss A Great Deal.",
+  title: "Stay Inspired.",
   description:
-    "Join our newsletter for exclusive launches, seasonal promotions and member-only discounts.",
+    "Receive exclusive offers, seasonal collections and member-only discounts.",
   placeholder: "Enter your email address",
   buttonText: "Subscribe",
 };
@@ -177,14 +184,14 @@ export const sortOptions = [
 ];
 
 export const aboutSection = {
-  title: "Shopping That Fits Your Lifestyle.",
+  title: "Curated For Modern Living.",
   description:
-    "CJOY STORE LLC brings together the essentials that make everyday life feel smoother — home comforts, smart gadgets, beauty favorites, and family finds. Browse with clarity, shop with confidence, and discover products designed around how you actually live.",
+    "DKJSTORE LLC exists to make everyday life feel lighter. We select home, kitchen, beauty, and lifestyle pieces with the quiet confidence of Scandinavian design — natural materials, soft neutrals, and objects that earn their place. No noise. Just better choices for how you live.",
   checklist: [
-    "Editorially curated across every category",
-    "Quality-first selection for everyday living",
-    "Bright, effortless shopping experience",
-    "Trusted finds for every room and routine",
+    "Thoughtfully curated for calm, modern homes",
+    "Warm materials and timeless silhouettes",
+    "Quality over trends — pieces made to last",
+    "Shopping that feels spacious, clear, and welcoming",
   ],
   buttonText: "Browse Collection",
   buttonLink: "/categories",
@@ -193,15 +200,15 @@ export const aboutSection = {
 
 export const homepageCategorySlugs = [
   "electronics",
-  "home-kitchen",
+  "kitchen",
+  "home",
   "bathroom",
   "beauty",
   "fashion-accessories",
-  "gaming",
-  "sports-outdoors",
   "office-supplies",
+  "sports-outdoors",
+  "gaming",
   "baby-products",
   "pet-supplies",
   "health-wellness",
-  "toys-games",
 ] as const;

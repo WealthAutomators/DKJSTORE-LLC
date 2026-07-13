@@ -41,13 +41,13 @@ export function CategoryCarousel() {
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
-                <div className="absolute inset-0 bg-gradient-to-r from-primary/75 via-primary/35 to-transparent transition-opacity duration-300 group-hover:from-primary/85" />
-                <div className="absolute inset-0 flex items-center p-5 md:p-7">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/25 to-black/10 transition-opacity duration-300 group-hover:from-black/65" />
+                <div className="absolute inset-0 flex items-end p-5 md:p-7">
                   <div>
                     <h3 className="text-lg font-semibold tracking-tight text-white md:text-xl">
                       {category.name}
                     </h3>
-                    <p className="mt-1 max-w-xs text-sm text-white/80 line-clamp-1">
+                    <p className="mt-1 max-w-xs text-sm text-white/85 line-clamp-2">
                       {category.description}
                     </p>
                   </div>

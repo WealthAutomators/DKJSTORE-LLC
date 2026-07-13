@@ -1,21 +1,14 @@
 export const company = {
-  name: "CJOY STORE LLC",
-  tagline: "Designed Around Everyday Living.",
+  name: "DKJSTORE LLC",
+  tagline: "Simple Living. Better Choices.",
   description:
-    "CJOY STORE LLC is a modern lifestyle retailer offering thoughtfully curated essentials — from home and electronics to beauty, fashion, and family favorites — designed for bright, elevated everyday living.",
-  email: "cjoystorellc@gmail.com",
-  address: {
-    street: "8264 KALB RIDGE STREET",
-    city: "PEOSTA",
-    state: "IA",
-    zip: "",
-    country: "United States",
-  },
+    "DKJSTORE LLC is a Scandinavian-inspired lifestyle retailer offering thoughtfully curated essentials for home, work and everyday living — calm design, warm materials, and products chosen for lasting comfort.",
+  email: "dkjstorellc@gmail.com",
   social: {
-    facebook: "https://facebook.com/cjoystorellc",
-    twitter: "https://twitter.com/cjoystorellc",
-    pinterest: "https://pinterest.com/cjoystorellc",
+    facebook: "https://facebook.com/dkjstorellc",
+    twitter: "https://twitter.com/dkjstorellc",
+    pinterest: "https://pinterest.com/dkjstorellc",
   },
   hours: "Mon–Fri: 9am–6pm CST",
-  copyright: `© ${new Date().getFullYear()} CJOY STORE LLC. All rights reserved.`,
+  copyright: `© ${new Date().getFullYear()} DKJSTORE LLC. All rights reserved.`,
 };

@@ -25,7 +25,7 @@ export function Footer() {
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-16">
           <div>
             <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
-              Shop
+              Collections
             </h3>
             <ul className="space-y-3.5">
               {footerLinks.shop.map((link) => (
@@ -43,7 +43,7 @@ export function Footer() {
 
           <div>
             <h3 className="mb-6 text-[11px] font-semibold uppercase tracking-[0.2em] text-foreground">
-              Customer Care
+              Support
             </h3>
             <ul className="space-y-3.5">
               {footerLinks.customerCare.map((link) => (
@@ -92,12 +92,7 @@ export function Footer() {
                   </Link>
                 </li>
               ))}
-              <li className="pt-2 leading-relaxed">
-                {company.address.street}
-                <br />
-                {company.address.city}, {company.address.state}
-              </li>
-              <li>
+              <li className="pt-2">
                 <a
                   href={`mailto:${company.email}`}
                   className="transition-colors hover:text-primary"

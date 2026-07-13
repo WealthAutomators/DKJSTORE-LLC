@@ -1,17 +1,22 @@
 import type { Metadata } from "next";
-import { Manrope } from "next/font/google";
+import { Inter, Outfit } from "next/font/google";
 import "./globals.css";
 import { SiteHeader } from "@/components/navbar/site-header";
 import { Footer } from "@/components/footer/footer";
 import { Providers } from "@/components/providers/Providers";
 import { company } from "@/data/company";
 
-const manrope = Manrope({
-  variable: "--font-manrope",
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
 });
 
-const siteUrl = "https://cjoystorellc.com";
+const outfit = Outfit({
+  variable: "--font-outfit",
+  subsets: ["latin"],
+});
+
+const siteUrl = "https://dkjstorellc.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -43,13 +48,6 @@ const organizationSchema = {
   url: siteUrl,
   email: company.email,
   slogan: company.tagline,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: company.address.street,
-    addressLocality: company.address.city,
-    addressRegion: company.address.state,
-    addressCountry: company.address.country,
-  },
   sameAs: [
     company.social.facebook,
     company.social.twitter,
@@ -63,7 +61,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${manrope.variable} h-full antialiased`}>
+    <html lang="en" className={`${inter.variable} ${outfit.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-background text-[16px] md:text-[17px]">
         <script
           type="application/ld+json"

@@ -1,30 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="280" height="48" viewBox="0 0 280 48" fill="none">
-  <rect x="0" y="4" width="40" height="40" rx="12" fill="#0F4C81"/>
+  <rect x="0" y="4" width="40" height="40" rx="12" fill="#3F5E52"/>
   <text
     x="20"
-    y="26"
+    y="24"
     text-anchor="middle"
     dominant-baseline="middle"
     fill="#FFFFFF"
     font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-    font-size="14"
+    font-size="11"
     font-weight="700"
-    letter-spacing="1"
-  >CJ</text>
-  <line x1="10" y1="34" x2="30" y2="34" stroke="#D4A017" stroke-width="1.75" stroke-linecap="round"/>
+    letter-spacing="0.5"
+  >DKJ</text>
+  <path
+    d="M14 33.5C16.5 31.5 18.5 31.5 20 33C21.5 31.5 23.5 31.5 26 33.5"
+    stroke="#C89F65"
+    stroke-width="1.5"
+    stroke-linecap="round"
+    fill="none"
+  />
   <text
     x="54"
     y="20"
-    fill="#0F4C81"
+    fill="#3F5E52"
     font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
     font-size="15"
     font-weight="700"
     letter-spacing="2.5"
-  >CJOY STORE</text>
+  >DKJSTORE</text>
   <text
     x="54"
     y="36"
-    fill="#D4A017"
+    fill="#C89F65"
     font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
     font-size="9"
     font-weight="600"

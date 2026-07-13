@@ -26,22 +26,23 @@ export default function AboutPage() {
           </div>
           <PageSection title="Our Story">
             <p>
-              CJOY STORE LLC was founded with a simple mission: design shopping around everyday
-              living. From electronics and home essentials to beauty, fashion, and family favorites —
-              we curate a bright, modern collection that balances form, function, and lasting quality.
+              DKJSTORE LLC was founded with a simple idea: everyday life feels better when
+              the objects around you are calm, useful, and thoughtfully made. From home textiles
+              and kitchen essentials to beauty and lifestyle favorites — we curate a Scandinavian-inspired
+              collection that prioritizes warmth, clarity, and lasting quality.
             </p>
             <p className="mt-4">
-              Based in Peosta, Iowa, we partner with trusted suppliers to offer premium products
-              without compromise. Every piece in our catalog is chosen with intention, and our team
-              is dedicated to making your shopping experience welcoming, clear, and effortless from
-              browsing to checkout.
+              We partner with trusted makers to offer products with natural materials, soft neutrals,
+              and quiet design. Every piece in our catalog is chosen with intention, and our team is
+              dedicated to making your shopping experience spacious, clear, and welcoming from browsing
+              to checkout.
             </p>
           </PageSection>
         </div>
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { icon: ShoppingBag, title: "Wide Selection", desc: "13+ categories covering everything your home and family needs." },
+            { icon: ShoppingBag, title: "Curated Selection", desc: "Twelve lifestyle departments spanning home, kitchen, beauty, and more." },
             { icon: Award, title: "Trusted Quality", desc: "Every product is carefully vetted for quality, value, and reliability." },
             { icon: Heart, title: "Customer First", desc: "30-day returns, responsive support, and a satisfaction guarantee." },
             { icon: Check, title: "Easy Shopping", desc: "One marketplace, one checkout — no jumping between multiple stores." },

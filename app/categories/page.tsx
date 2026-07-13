@@ -7,7 +7,7 @@ import { Container } from "@/components/ui/container";
 export const metadata = {
   title: "Shop by Category",
   description:
-    "Browse every department at CJOY STORE LLC — electronics, home & kitchen, beauty, toys, sports, pet supplies and more.",
+    "Browse every department at DKJSTORE LLC — home, kitchen, electronics, beauty, fashion, and more for calm everyday living.",
 };
 
 export default function CategoriesPage() {

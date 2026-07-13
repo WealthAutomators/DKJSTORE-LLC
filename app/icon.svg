@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#0F4C81"/>
+  <rect width="32" height="32" rx="8" fill="#3F5E52"/>
   <text
     x="16"
     y="17"
     text-anchor="middle"
     dominant-baseline="middle"
-    fill="#D4A017"
+    fill="#FFFFFF"
     font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
-    font-size="12"
+    font-size="9"
     font-weight="700"
-    letter-spacing="0.5"
-  >CJ</text>
+    letter-spacing="0.4"
+  >DKJ</text>
 </svg>

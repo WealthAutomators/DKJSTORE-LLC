@@ -4,7 +4,7 @@ export const faqItems = [
   {
     question: `What types of products does ${company.name} sell?`,
     answer:
-      "We offer a curated range of products across electronics, home & kitchen, bathroom essentials, beauty & personal care, toys & games, pet supplies, sports & outdoors, office supplies, health & wellness, baby products, and fashion accessories — selected for modern living.",
+      "We offer a curated range of products across electronics, kitchen, home, bathroom, beauty, fashion, office, sports, gaming, baby, pet, and health — selected for calm, modern living.",
   },
   {
     question: "Do you offer free shipping?",
@@ -196,11 +196,11 @@ export const privacyPolicy = {
       content:
         "You may request access to, correction of, or deletion of your personal data at any time by contacting us at " +
         company.email +
-        ". Iowa residents have additional rights under applicable state privacy laws.",
+        ". You may also have additional rights under applicable state privacy laws.",
     },
     {
       title: "Contact",
-      content: `For privacy-related inquiries, contact us at ${company.email} or write to: ${company.name}, ${company.address.street}, ${company.address.city}, ${company.address.state} ${company.address.zip}.`,
+      content: `For privacy-related inquiries, contact us at ${company.email}.`,
     },
   ],
 };
@@ -234,7 +234,7 @@ export const termsPolicy = {
     {
       title: "Governing Law",
       content:
-        "These terms are governed by the laws of the State of Iowa, United States. Any disputes shall be resolved in the courts of Peosta, Iowa.",
+        "These terms are governed by the laws of the United States. Any disputes shall be resolved in the courts of competent jurisdiction.",
     },
   ],
 };

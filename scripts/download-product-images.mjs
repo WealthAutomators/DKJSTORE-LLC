@@ -27,30 +27,34 @@ function loadEnvLocal() {
 const SEARCH_QUERIES = {
   "wireless-earbuds": "wireless earbuds product",
   "bluetooth-speaker": "portable bluetooth speaker",
-  "smart-power-strip": "smart power strip surge protector",
+  "gaming-headset": "wireless gaming headset",
+  "wireless-gaming-mouse": "wireless gaming mouse",
   "electric-kettle": "electric glass kettle",
   "air-fryer": "digital air fryer kitchen",
   "coffee-grinder": "burr coffee grinder",
-  "bath-towel-set": "luxury bath towel set",
+  "bath-towel-set": "luxury bath towel set beige",
   "shower-caddy-organizer": "shower caddy organizer",
-  "kids-learning-tablet": "kids learning tablet",
-  "stem-robot-kit": "STEM robot building kit toy",
+  "linen-duvet-cover-set": "linen duvet bedding natural",
+  "wool-throw-blanket": "wool throw blanket sofa",
   "dog-bed": "orthopedic dog bed",
-  "pet-food-storage": "pet food storage container",
+  "scented-soy-candle": "soy candle ceramic jar",
   "vitamin-c-serum-set": "vitamin c skincare serum",
   "hair-care-bundle": "shampoo conditioner hair care",
-  "yoga-mat": "yoga mat fitness",
-  "resistance-bands-set": "resistance bands exercise",
-  "standing-desk-lamp": "LED desk lamp office",
-  "ergonomic-mouse-pad": "ergonomic mouse pad wrist rest",
-  "leather-wallet": "leather wallet mens",
-  "sunglasses-classic": "polarized sunglasses",
-  "baby-monitor": "video baby monitor",
+  "yoga-mat": "yoga mat fitness sage",
+  "standing-desk-lamp": "minimal LED desk lamp",
+  "minimal-desk-organizer": "oak wood desk organizer",
+  "leather-wallet": "slim leather wallet",
+  "cashmere-blend-scarf": "cashmere scarf beige",
+  "ceramic-dinnerware-set": "matte ceramic dinnerware set",
   "soft-plush-blanket": "soft baby blanket plush",
-  "building-blocks-set": "building blocks toys children",
-  "board-game-family": "family board game",
+  "oak-serving-tray": "oak wood serving tray",
+  "stoneware-mug-set": "stoneware ceramic mug set",
   "foam-roller": "foam roller fitness",
-  "essential-oil-diffuser": "essential oil diffuser",
+  "essential-oil-diffuser": "essential oil diffuser wood",
+  "bamboo-bathroom-set": "bamboo bathroom accessories",
+  "linen-apron": "linen kitchen apron",
+  "rattan-storage-basket": "rattan wicker storage basket",
+  "olive-wood-cutting-board": "olive wood cutting board",
 };
 
 function parseProducts() {
@@ -144,7 +148,20 @@ async function main() {
   }
 
   const products = parseProducts();
-  console.log(`Fetching images for ${products.length} products (${products.length} API searches)...\n`);
+  const onlySlugs = process.env.ONLY_SLUGS
+    ? new Set(process.env.ONLY_SLUGS.split(",").map((s) => s.trim()).filter(Boolean))
+    : null;
+  const skipExisting = process.env.SKIP_EXISTING === "1";
+  const filtered = products.filter((p) => {
+    if (onlySlugs && !onlySlugs.has(p.slug)) return false;
+    if (skipExisting) {
+      const dest1 = path.join(PUBLIC, "products", `${p.slug}-1.jpg`);
+      const dest2 = path.join(PUBLIC, "products", `${p.slug}-2.jpg`);
+      if (fs.existsSync(dest1) && fs.existsSync(dest2)) return false;
+    }
+    return true;
+  });
+  console.log(`Fetching images for ${filtered.length} products...\n`);
 
   const usedPhotoIds = new Set();
   const usedHashes = new Set();
@@ -152,13 +169,13 @@ async function main() {
   let failed = 0;
   let apiCalls = 0;
 
-  for (let i = 0; i < products.length; i++) {
-    const product = products[i];
+  for (let i = 0; i < filtered.length; i++) {
+    const product = filtered[i];
     const dest1 = path.join(PUBLIC, "products", `${product.slug}-1.jpg`);
     const dest2 = path.join(PUBLIC, "products", `${product.slug}-2.jpg`);
     fs.mkdirSync(path.dirname(dest1), { recursive: true });
 
-    process.stdout.write(`[${i + 1}/${products.length}] ${product.name}... `);
+    process.stdout.write(`[${i + 1}/${filtered.length}] ${product.name}... `);
 
     try {
       const { photos, searchesUsed } = await fetchImagesForProduct(accessKey, product, usedPhotoIds);
@@ -190,7 +207,7 @@ async function main() {
       console.log(`✗ ${err.message}`);
     }
 
-    if (i < products.length - 1) {
+    if (i < filtered.length - 1) {
       await sleep(1200);
     }
   }

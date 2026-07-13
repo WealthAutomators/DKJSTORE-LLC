@@ -22,8 +22,8 @@ export function CustomerReviews() {
     <section className="bg-muted/40 py-20 md:py-28">
       <Container>
         <SectionHeading
-          title="Customer Reviews"
-          subtitle="Real stories from shoppers across every corner of everyday living."
+          title="Testimonials"
+          subtitle="Verified notes from shoppers who chose calm, considered living."
           centered
         />
         <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -56,7 +56,7 @@ export function CustomerReviews() {
                 <StarRating rating={t.rating} showCount={false} size="sm" />
                 <span className="inline-flex items-center gap-1 rounded-full bg-primary/8 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-primary">
                   <BadgeCheck className="h-3 w-3" />
-                  Verified
+                  Verified Purchase
                 </span>
               </div>
 

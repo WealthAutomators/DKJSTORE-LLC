@@ -23,8 +23,8 @@ export function BestSellers() {
     <section className="bg-muted/30 py-20 md:py-28">
       <Container>
         <SectionHeading
-          title="Best Sellers"
-          subtitle="Customer favorites across the store — shop the pieces everyone loves."
+          title="Featured Products"
+          subtitle="Editorially selected pieces for calm, modern living."
           viewMoreLink="/best-sellers"
         />
 

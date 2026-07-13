@@ -1,20 +1,19 @@
-# CJOY STORE LLC
+# DKJSTORE LLC
 
-Next.js ecommerce storefront for **CJOY STORE LLC**.
+Next.js ecommerce storefront for **DKJSTORE LLC**.
 
-CJOY STORE LLC — *Designed Around Everyday Living.* — is a premium modern lifestyle retailer for electronics, home essentials, beauty, fashion, and more. Brand assets, colors, copy, and product data are data-driven, so the storefront can be re-themed without rewriting components.
+DKJSTORE LLC — *Simple Living. Better Choices.* — is a Scandinavian-inspired lifestyle retailer for home, kitchen, beauty, electronics, and everyday essentials. Brand assets, colors, copy, and product data are data-driven, so the storefront can be re-themed without rewriting components.
 
 ## Stack
 
-- Next.js App Router
-- React
+- Next.js 16 App Router
+- React 19
 - TypeScript
-- Tailwind CSS
-- shadcn/ui / Radix UI
-- Framer Motion
-- Embla Carousel
+- Tailwind CSS v4
+- shadcn/ui · Radix UI
+- Framer Motion · Embla Carousel
 
-## Getting Started
+## Getting started
 
 ```bash
 npm install
@@ -22,3 +21,12 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000).
+
+## Images
+
+Product and homepage imagery can be refreshed with Unsplash during local development only. Set `UNSPLASH_ACCESS_KEY` in `.env.local` (never commit the key), then run:
+
+```bash
+npm run images:products
+npm run images:homepage
+```

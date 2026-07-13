@@ -34,8 +34,8 @@ export function SplitLifestyleSection() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="flex max-w-lg flex-col justify-center lg:py-12"
           >
-            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-secondary">
-              Lifestyle
+            <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-primary">
+              Our Philosophy
             </p>
             <h2 className="mt-4 text-3xl font-semibold tracking-tight md:text-4xl lg:text-[2.75rem] lg:leading-[1.15]">
               {aboutSection.title}

@@ -4,7 +4,6 @@ import { homepageTrendingSlugs } from "@/data/homepage";
 import { getProductsBySlugs } from "@/data/products";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
-import { Carousel } from "@/components/ui/carousel";
 import { ProductCard } from "@/components/product/product-card";
 
 export function TrendingProducts() {
@@ -13,12 +12,21 @@ export function TrendingProducts() {
   return (
     <section className="bg-muted/40 py-20 md:py-28">
       <Container>
-        <SectionHeading title="Trending Products" viewMoreLink="/shop" />
-        <Carousel slidesToShow={4} className="px-8">
+        <SectionHeading
+          title="Customer Favorites"
+          subtitle="Products our shoppers return to again and again."
+          viewMoreLink="/shop"
+        />
+        <div className="mt-2 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-4">
           {products.map((product) => (
-            <ProductCard key={product.id} product={product} />
+            <div
+              key={product.id}
+              className="transition-transform duration-300 hover:-translate-y-1"
+            >
+              <ProductCard product={product} />
+            </div>
           ))}
-        </Carousel>
+        </div>
       </Container>
     </section>
   );

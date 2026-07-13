@@ -17,12 +17,12 @@ export function DealsOfTheDay() {
       <Container>
         <div className="mb-10 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <span className="mb-3 inline-flex items-center rounded-full bg-secondary px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
+            <span className="mb-3 inline-flex items-center rounded-full bg-accent px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-white">
               Flash Deals
             </span>
             <SectionHeading
               title="Limited-Time Offers"
-              subtitle="Hand-picked savings with gold-marked discounts."
+              subtitle="Seasonal savings on thoughtfully chosen essentials."
               className="mb-0"
             />
           </div>

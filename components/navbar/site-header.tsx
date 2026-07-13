@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { Heart, Menu, ShoppingBag, User, X, Truck } from "lucide-react";
+import { Heart, Menu, ShoppingBag, User, X } from "lucide-react";
 import { company } from "@/data/company";
 import { announcementText, navigationLinks } from "@/data/navigation";
 import { useCart } from "@/context/CartContext";
@@ -47,17 +47,8 @@ export function SiteHeader() {
     <header className="sticky top-0 z-50">
       {/* Announcement bar */}
       <div className="bg-primary text-center text-xs font-medium text-white sm:text-sm">
-        <Container className="flex items-center justify-center gap-2 py-2">
-          <Truck className="hidden h-3.5 w-3.5 text-secondary sm:block" />
-          <p>
-            {announcementText}
-            <Link
-              href="/shop?sale=true"
-              className="ml-2 font-semibold text-accent underline-offset-2 transition-colors hover:underline"
-            >
-              Shop Deals →
-            </Link>
-          </p>
+        <Container className="flex items-center justify-center gap-2 py-2.5">
+          <p>{announcementText}</p>
         </Container>
       </div>
 
@@ -66,7 +57,7 @@ export function SiteHeader() {
         className={cn(
           "border-b border-border/60 transition-all duration-300",
           scrolled
-            ? "bg-white/75 shadow-sm backdrop-blur-xl"
+            ? "bg-white/90 shadow-[0_8px_30px_rgba(46,46,46,0.08)] backdrop-blur-xl"
             : "bg-white/95 backdrop-blur-md"
         )}
       >
@@ -102,7 +93,7 @@ export function SiteHeader() {
                 <Link href="/wishlist" aria-label="Wishlist">
                   <Heart className="h-[18px] w-[18px]" />
                   {wishlist.length > 0 && (
-                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-secondary text-[10px] font-bold text-white">
+                    <span className="absolute -right-0.5 -top-0.5 flex h-4 w-4 items-center justify-center rounded-full bg-accent text-[10px] font-bold text-white">
                       {wishlist.length}
                     </span>
                   )}
